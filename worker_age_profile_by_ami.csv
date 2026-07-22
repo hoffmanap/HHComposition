@@ -1,0 +1,3 @@
+below_70_ami,weighted_hh_count,avg_workers_per_hh,pct_with_children,pct_with_senior,pct_with_roommate,pct_with_grandchild_or_parent
+False,172912,1.587113676320903,0.39282987878227077,0.23402077357268436,0.0,0.0
+True,123430,0.7636555132463745,0.3765454103540468,0.34845661508547354,0.0,0.0
